@@ -1,0 +1,4 @@
+[submodule "newSite/themes/blowfish"]
+	path = newSite/themes/blowfish
+	url = https://github.com/nunocoracao/blowfish.git
+	branch = main
